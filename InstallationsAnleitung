@@ -1,0 +1,10 @@
+# 1. Als root einloggen und Code holen
+apt-get install -y git
+git clone https://github.com/ruehlingdaniel/webfleet-by-handrich.git /opt/webfleet-setup
+cd /opt/webfleet-setup
+
+# 2. Installer starten
+bash install.sh
+
+# 3. Im Browser öffnen
+http://DEINE-SERVER-IP
