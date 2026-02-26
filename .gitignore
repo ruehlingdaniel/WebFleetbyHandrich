@@ -1,0 +1,43 @@
+# ── Zugangsdaten & Secrets ─────────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Datenbank & persistente Daten ─────────────────────────────────────────────
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# ── Node.js ───────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Deploy-Hilfsdateien ────────────────────────────────────────────────────────
+.push-target
+deploy.sh
+
+# ── Test-Skripte (Entwicklungshilfen) ─────────────────────────────────────────
+test-api*.js
+test-orderstates.js
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Claude Code ───────────────────────────────────────────────────────────────
+.claude/
